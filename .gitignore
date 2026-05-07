@@ -1,0 +1,21 @@
+# Keil MDK 编译输出
+*.axf
+*.d
+*.dep
+*.htm
+*.lnp
+*.lst
+*.map
+*.o
+*.sct
+*.tra
+*.uvguix.*
+*.uvoptx
+*.bak
+
+# 编译中间目录
+Objects/
+Listings/
+
+# JLink
+JLinkLog.txt
